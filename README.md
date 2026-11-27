@@ -8,10 +8,10 @@ All jobs and companies are fictional. No personal data is used.
 You need **Node 20 or newer**. Open a terminal in this project folder. There are
 no packages to install.
 
-```sh
-npm start      # then open http://localhost:3000
-npm test       # runs the tests in test/
-```
+To start the job board, run `npm start` in the terminal. Then open
+http://localhost:3000 in your web browser.
+
+To check that everything works correctly, run `npm test` in the terminal.
 
 The server uses port `3000` by default; set `PORT` to use another port.
 
